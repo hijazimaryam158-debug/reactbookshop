@@ -1,0 +1,10 @@
+[build]
+  # CI=false stops Netlify from failing the build because of small lint warnings
+  command = "CI=false npm run build"
+  publish = "build"
+
+# Makes React Router work on refresh / direct links
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

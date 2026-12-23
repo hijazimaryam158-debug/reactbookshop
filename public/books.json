@@ -1,0 +1,21 @@
+[
+  { "id": "1", "title": "To Kill a Mockingbird", "author": "Harper Lee", "year": 1960, "genre": "fiction", "price": 11.99, "image": "https://covers.openlibrary.org/b/isbn/9780061120084-M.jpg?default=false" },
+  { "id": "2", "title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "year": 1925, "genre": "fiction", "price": 9.99, "image": "https://covers.openlibrary.org/b/isbn/9780743273565-M.jpg?default=false" },
+  { "id": "3", "title": "The Kite Runner", "author": "Khaled Hosseini", "year": 2003, "genre": "fiction", "price": 12.99, "image": "https://covers.openlibrary.org/b/isbn/9781594631931-M.jpg?default=false" },
+
+  { "id": "4", "title": "The Hobbit", "author": "J.R.R. Tolkien", "year": 1937, "genre": "fantasy", "price": 10.99, "image": "https://covers.openlibrary.org/b/isbn/9780547928227-M.jpg?default=false" },
+  { "id": "5", "title": "The Name of the Wind", "author": "Patrick Rothfuss", "year": 2007, "genre": "fantasy", "price": 13.99, "image": "https://covers.openlibrary.org/b/isbn/9780756404741-M.jpg?default=false" },
+  { "id": "6", "title": "A Game of Thrones", "author": "George R.R. Martin", "year": 1996, "genre": "fantasy", "price": 14.99, "image": "https://covers.openlibrary.org/b/isbn/9780553593716-M.jpg?default=false" },
+
+  { "id": "7", "title": "Dune", "author": "Frank Herbert", "year": 1965, "genre": "science_fiction", "price": 12.49, "image": "https://covers.openlibrary.org/b/isbn/9780441172719-M.jpg?default=false" },
+  { "id": "8", "title": "The Martian", "author": "Andy Weir", "year": 2011, "genre": "science_fiction", "price": 11.49, "image": "https://covers.openlibrary.org/b/isbn/9780553418026-M.jpg?default=false" },
+  { "id": "9", "title": "Neuromancer", "author": "William Gibson", "year": 1984, "genre": "science_fiction", "price": 9.49, "image": "https://covers.openlibrary.org/b/isbn/9780441569595-M.jpg?default=false" },
+
+  { "id": "10", "title": "Murder on the Orient Express", "author": "Agatha Christie", "year": 1934, "genre": "mystery", "price": 8.99, "image": "https://covers.openlibrary.org/b/isbn/9780062693662-M.jpg?default=false" },
+  { "id": "11", "title": "Gone Girl", "author": "Gillian Flynn", "year": 2012, "genre": "mystery", "price": 10.49, "image": "https://covers.openlibrary.org/b/isbn/9780307588371-M.jpg?default=false" },
+  { "id": "12", "title": "The Da Vinci Code", "author": "Dan Brown", "year": 2003, "genre": "mystery", "price": 9.99, "image": "https://covers.openlibrary.org/b/isbn/9780307474278-M.jpg?default=false" },
+
+  { "id": "13", "title": "Pride and Prejudice", "author": "Jane Austen", "year": 1813, "genre": "romance", "price": 7.99, "image": "https://covers.openlibrary.org/b/isbn/9780141439518-M.jpg?default=false" },
+  { "id": "14", "title": "Me Before You", "author": "Jojo Moyes", "year": 2012, "genre": "romance", "price": 10.99, "image": "https://covers.openlibrary.org/b/isbn/9780143124542-M.jpg?default=false" },
+  { "id": "15", "title": "Outlander", "author": "Diana Gabaldon", "year": 1991, "genre": "romance", "price": 13.49, "image": "https://covers.openlibrary.org/b/isbn/9780440212560-M.jpg?default=false" }
+]
