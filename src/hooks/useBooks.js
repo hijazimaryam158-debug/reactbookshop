@@ -1,13 +1,11 @@
 import { useEffect, useState } from "react";
 
-const BOOKS_URL = "/books.json";
-
+const BOOKS_URL = "books.json";
 
 export function useBooks(genre) {
   const [allBooks, setAllBooks] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-
 
   useEffect(() => {
     async function loadBooks() {
@@ -26,7 +24,6 @@ export function useBooks(genre) {
 
     loadBooks();
   }, []);
-
 
   let books = allBooks;
   if (genre !== "all") {
