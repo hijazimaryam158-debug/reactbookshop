@@ -12,7 +12,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <NavLink to="/" className="brand">
-        Aosis Books
+        PageTurner Books
       </NavLink>
 
       <nav className="nav-links">
